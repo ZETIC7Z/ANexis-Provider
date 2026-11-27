@@ -416,3 +416,15 @@ Inspired by community scraping/stream aggregation efforts. Credits also to the o
 > *Happy streaming & hacking!* ✨
 
 ---
+
+---
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ZETIC7Z/ANexis-Provider&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ZETIC7Z/ANexis-Provider&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ZETIC7Z/ANexis-Provider&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ZETIC7Z/ANexis-Provider&type=Date" />
+ </picture>
+</a>
